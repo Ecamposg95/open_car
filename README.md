@@ -34,7 +34,10 @@ OpenDrive Platform
 opendrive-platform/
 │
 ├── apps/
-│   └── neurodrive-vision-mvp/   # Primer módulo: percepción visual en navegador
+│   └── neurodrive-vision-mobile-mvp/   # Primer módulo: percepción visual en navegador
+│       ├── frontend/                   # React 18 + Vite + TS + Tailwind + TensorFlow.js
+│       ├── backend/                    # FastAPI (sirve la SPA + /api/health)
+│       └── docs/
 │
 ├── docs/                        # Documentación a nivel plataforma
 │   ├── opendrive-platform.md
@@ -51,14 +54,14 @@ opendrive-platform/
 - [Visión de producto NeuroDrive](docs/neurodrive-product-vision.md)
 - [Principios técnicos](docs/technical-principles.md)
 
-### Primer módulo — NeuroDrive Vision MVP
-- [README del MVP](apps/neurodrive-vision-mvp/README.md)
-- [Task Pack técnico (canónico)](apps/neurodrive-vision-mvp/docs/task-pack.md)
-- [Arquitectura](apps/neurodrive-vision-mvp/docs/architecture.md)
-- [Roadmap y milestones](apps/neurodrive-vision-mvp/docs/roadmap.md)
-- [Especificación de frontend](apps/neurodrive-vision-mvp/docs/frontend-spec.md)
-- [Deploy en Railway](apps/neurodrive-vision-mvp/docs/railway-deploy.md)
-- [Notas de seguridad](apps/neurodrive-vision-mvp/docs/safety-notes.md)
+### Primer módulo — NeuroDrive Vision Mobile
+- [README del MVP](apps/neurodrive-vision-mobile-mvp/README.md)
+- [Task Pack técnico (canónico)](apps/neurodrive-vision-mobile-mvp/docs/task-pack.md)
+- [Visión de producto](apps/neurodrive-vision-mobile-mvp/docs/product-vision.md)
+- [Arquitectura](apps/neurodrive-vision-mobile-mvp/docs/architecture.md)
+- [Roadmap y milestones](apps/neurodrive-vision-mobile-mvp/docs/roadmap.md)
+- [Deploy en Railway](apps/neurodrive-vision-mobile-mvp/docs/railway-deploy.md)
+- [Notas de seguridad](apps/neurodrive-vision-mobile-mvp/docs/safety-notes.md)
 
 ## Tesis del proyecto
 

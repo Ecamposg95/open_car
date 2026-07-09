@@ -52,7 +52,7 @@ ningún vehículo; valida tres capacidades fundacionales:
 2. Inferencia de visión computacional en tiempo real.
 3. Visualización clara de objetos detectados mediante bounding boxes.
 
-Ver el [Task Pack técnico del MVP](../apps/neurodrive-vision-mvp/docs/task-pack.md).
+Ver el [Task Pack técnico del MVP](../apps/neurodrive-vision-mobile-mvp/docs/task-pack.md).
 
 ## Roadmap posterior al MVP
 

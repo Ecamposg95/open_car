@@ -46,4 +46,4 @@ La fase actual del proyecto es **percepción visual, no autonomía vehicular**. 
 módulo de esta etapa debe controlar dirección, aceleración, frenado ni actuadores físicos.
 Cualquier integración futura con vehículos debe validarse primero en simulador, banco de
 pruebas o entornos privados controlados. Ver las
-[notas de seguridad del MVP](../apps/neurodrive-vision-mvp/docs/safety-notes.md).
+[notas de seguridad del MVP](../apps/neurodrive-vision-mobile-mvp/docs/safety-notes.md).

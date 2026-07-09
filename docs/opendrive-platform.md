@@ -84,8 +84,8 @@ opendrive-platform/
 └── examples/
 ```
 
-> Nota: el primer módulo funcional vive en `apps/neurodrive-vision-mvp/` (ver
-> [Task Pack técnico](../apps/neurodrive-vision-mvp/docs/task-pack.md)). La estructura de
+> Nota: el primer módulo funcional vive en `apps/neurodrive-vision-mobile-mvp/` (ver
+> [Task Pack técnico](../apps/neurodrive-vision-mobile-mvp/docs/task-pack.md)). La estructura de
 > arriba es la meta a largo plazo del ecosistema completo.
 
 ## Tesis
